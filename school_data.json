@@ -1,0 +1,54 @@
+{
+    "students": [
+        {
+            "name": "Utkarsh Dahiya",
+            "age": 18,
+            "email": "abfitagbijb@gmail.com",
+            "roll_no": "23",
+            "grades": {
+                "maths": 8.0
+            }
+        },
+        {
+            "name": "amit",
+            "age": 17,
+            "email": "amit@gmail.com",
+            "roll_no": "24",
+            "grades": {
+                "English": 7.0
+            }
+        },
+        {
+            "name": "ajay",
+            "age": 17,
+            "email": "ajay@gmail.com",
+            "roll_no": "21",
+            "grades": {
+                "sst": 7.5
+            }
+        }
+    ],
+    "teachers": [
+        {
+            "name": "sumit shukla",
+            "age": 36,
+            "email": "sumit@gmail.com",
+            "subject": "sst",
+            "emp_id": "sumit123"
+        },
+        {
+            "name": "anjali singh",
+            "age": 30,
+            "email": "anjali@gmail.com",
+            "subject": "English",
+            "emp_id": "anjali123"
+        },
+        {
+            "name": "arun",
+            "age": 32,
+            "email": "arun@gmail.com",
+            "subject": "maths",
+            "emp_id": "arun123"
+        }
+    ]
+}
